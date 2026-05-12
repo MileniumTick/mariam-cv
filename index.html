@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="es" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mariam Rojas | Supervisión de Call Center</title>
+    <meta
+      name="description"
+      content="CV interactivo de Mariam Rojas Ávila, profesional en supervisión de call center, ventas, QA y formación de equipos en Costa Rica."
+    />
+    <meta name="theme-color" content="#fffaf0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+            },
+            colors: {
+              canvas: "#fffaf0",
+              ink: "#0a0a0a",
+              body: "#3a3a3a",
+              soft: "#faf5e8",
+              cream: "#f5f0e0",
+              line: "#e7ddc9",
+              pink: "#ff4d8b",
+              teal: "#1a3a3a",
+              lavender: "#b8a4ed",
+              peach: "#ffb084",
+              ochre: "#e8b94a",
+              mint: "#a4d4c5",
+              coral: "#ff6b5a",
+            },
+            boxShadow: {
+              float: "0 24px 60px rgba(10, 10, 10, 0.10)",
+              soft: "0 16px 40px rgba(10, 10, 10, 0.08)",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      html {
+        color-scheme: light;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+        background: #fffaf0;
+        color: #3a3a3a;
+        -webkit-tap-highlight-color: rgba(255, 77, 139, 0.18);
+      }
+      .display-title {
+        letter-spacing: -0.05em;
+        text-wrap: balance;
+      }
+      .blob {
+        filter: blur(45px);
+        opacity: 0.6;
+      }
+      .card-hover {
+        transition:
+          transform 0.25s ease,
+          box-shadow 0.25s ease,
+          background-color 0.25s ease;
+      }
+      .card-hover:hover {
+        transform: translateY(-6px) rotate(-1deg);
+      }
+      .paper-grid {
+        background-image:
+          linear-gradient(rgba(231, 221, 201, 0.45) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(231, 221, 201, 0.45) 1px, transparent 1px);
+        background-size: 28px 28px;
+      }
+      .anchor-section {
+        scroll-margin-top: 7rem;
+      }
+      .focus-ring {
+        outline: none;
+      }
+      .focus-ring:focus-visible {
+        box-shadow:
+          0 0 0 3px rgba(255, 250, 240, 1),
+          0 0 0 6px rgba(255, 77, 139, 0.45);
+      }
+      ::-webkit-scrollbar {
+        width: 10px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #faf5e8;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #e8b94a;
+        border-radius: 999px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #ff4d8b;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+        }
+        .card-hover:hover {
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+  <body
+    class="overflow-x-hidden antialiased selection:bg-pink selection:text-white"
+  >
+    <a
+      href="#main-content"
+      class="focus-ring sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-ink focus:px-5 focus:py-3 focus:text-sm focus:font-semibold focus:text-white"
+    >
+      Saltar al contenido principal
+    </a>
+
+    <div class="fixed inset-0 -z-10 overflow-hidden" aria-hidden="true">
+      <div
+        class="blob absolute -left-16 -top-24 h-72 w-72 rounded-full bg-peach"
+      ></div>
+      <div
+        class="blob absolute right-0 top-40 h-80 w-80 rounded-full bg-lavender"
+      ></div>
+      <div
+        class="blob absolute bottom-20 left-1/3 h-72 w-72 rounded-full bg-mint"
+      ></div>
+    </div>
+
+    <header
+      class="fixed inset-x-0 top-0 z-50 border-b border-line/80 bg-canvas/90 backdrop-blur-xl"
+    >
+      <nav
+        aria-label="Principal"
+        class="mx-auto max-w-6xl px-4 py-4 sm:px-6 lg:px-8"
+      >
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <a
+            href="#top"
+            class="focus-ring flex min-h-[44px] items-center gap-3 rounded-2xl text-ink"
+          >
+            <span
+              class="flex h-11 w-11 items-center justify-center rounded-2xl bg-pink text-lg font-extrabold text-white shadow-soft"
+              >MR</span
+            >
+            <div class="min-w-0">
+              <p
+                class="text-xs font-semibold uppercase tracking-[0.22em] text-body/70"
+              >
+                Supervisión Comercial
+              </p>
+              <p class="text-lg font-bold text-ink">Mariam Rojas</p>
+            </div>
+          </a>
+
+          <div class="flex min-h-[44px] items-center gap-2">
+            <a
+              href="#contacto"
+              class="focus-ring inline-flex min-h-[44px] items-center justify-center rounded-2xl bg-ink px-5 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-teal"
+            >
+              Contactar
+            </a>
+          </div>
+        </div>
+
+        <div class="mt-4 flex flex-wrap gap-2 md:gap-3">
+          <a
+            href="#perfil"
+            class="focus-ring inline-flex min-h-[44px] items-center rounded-full bg-canvas px-4 py-2 text-sm font-medium text-body transition hover:bg-cream hover:text-ink"
+            >Perfil</a
+          >
+          <a
+            href="#impacto"
+            class="focus-ring inline-flex min-h-[44px] items-center rounded-full bg-canvas px-4 py-2 text-sm font-medium text-body transition hover:bg-mint/60 hover:text-ink"
+            >Impacto</a
+          >
+          <a
+            href="#experiencia"
+            class="focus-ring inline-flex min-h-[44px] items-center rounded-full bg-canvas px-4 py-2 text-sm font-medium text-body transition hover:bg-lavender/45 hover:text-ink"
+            >Experiencia</a
+          >
+          <a
+            href="#habilidades"
+            class="focus-ring inline-flex min-h-[44px] items-center rounded-full bg-canvas px-4 py-2 text-sm font-medium text-body transition hover:bg-peach/45 hover:text-ink"
+            >Habilidades</a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <section
+        class="anchor-section px-4 pb-20 pt-36 sm:px-6 md:pb-24 md:pt-44 lg:px-8"
+        id="top"
+      >
+        <div
+          class="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-[1.08fr_.92fr] lg:gap-14"
+        >
+          <div>
+            <div
+              class="mb-6 inline-flex items-center gap-2 rounded-full border border-line bg-soft px-4 py-2 text-sm font-semibold text-teal"
+            >
+              <span class="inline-flex h-3 w-3 rounded-full bg-pink"></span>
+              Disponible para nuevos retos en supervisión
+            </div>
+            <p
+              class="mb-4 text-sm font-bold uppercase tracking-[0.25em] text-coral"
+            >
+              Ventas • Liderazgo • Calidad
+            </p>
+            <h1
+              class="display-title max-w-3xl text-5xl font-extrabold leading-none text-ink sm:text-6xl lg:text-7xl"
+            >
+              KPIs con color,
+              <span class="text-pink">equipos con energía</span>
+              y resultados reales.
+            </h1>
+            <p class="mt-6 max-w-2xl text-lg leading-8 text-body sm:text-xl">
+              Mariam Rojas convierte operación, coaching y seguimiento comercial
+              en cumplimiento sostenido. Más de 5 años potenciando conversión,
+              QA y formación de agentes.
+            </p>
+
+            <div class="mt-8 flex flex-col gap-4 sm:flex-row">
+              <a
+                href="#contacto"
+                class="focus-ring inline-flex min-h-[52px] items-center justify-center rounded-2xl bg-ink px-7 py-4 text-center font-semibold text-white shadow-soft transition hover:-translate-y-1 hover:bg-pink"
+              >
+                <i class="fa-solid fa-envelope mr-2" aria-hidden="true"></i
+                >Agendar conversación
+              </a>
+              <a
+                href="#experiencia"
+                class="focus-ring inline-flex min-h-[52px] items-center justify-center rounded-2xl border border-line bg-canvas px-7 py-4 text-center font-semibold text-ink transition hover:-translate-y-1 hover:bg-cream"
+              >
+                Ver experiencia
+                <i class="fa-solid fa-arrow-down ml-2" aria-hidden="true"></i>
+              </a>
+            </div>
+
+            <ul class="mt-8 grid gap-3 text-sm text-body sm:grid-cols-3">
+              <li
+                class="rounded-2xl border border-line/80 bg-canvas/80 px-4 py-4 shadow-soft"
+              >
+                <p class="font-bold text-ink">96+ personas</p>
+                <p class="mt-1 text-body/80">
+                  capacitadas con foco en productividad.
+                </p>
+              </li>
+              <li
+                class="rounded-2xl border border-line/80 bg-canvas/80 px-4 py-4 shadow-soft"
+              >
+                <p class="font-bold text-ink">115% meta</p>
+                <p class="mt-1 text-body/80">
+                  sostenida por trimestres consecutivos.
+                </p>
+              </li>
+              <li
+                class="rounded-2xl border border-line/80 bg-canvas/80 px-4 py-4 shadow-soft"
+              >
+                <p class="font-bold text-ink">99.9% QA</p>
+                <p class="mt-1 text-body/80">
+                  incluso en operación de alto volumen.
+                </p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="relative">
+            <div
+              class="paper-grid relative overflow-hidden rounded-[2rem] border border-line bg-soft p-6 shadow-float"
+            >
+              <div
+                class="absolute right-5 top-5 rounded-full bg-ochre px-4 py-2 text-xs font-bold uppercase tracking-[0.2em] text-ink"
+              >
+                Top performer
+              </div>
+              <div class="rounded-[1.7rem] bg-lavender p-3">
+                <img
+                  src="./public/1751004112238.jpeg"
+                  alt="Retrato profesional de Mariam Rojas Ávila"
+                  width="400"
+                  height="400"
+                  loading="eager"
+                  fetchpriority="high"
+                  class="h-[420px] w-full rounded-[1.4rem] object-cover object-center shadow-soft"
+                />
+              </div>
+              <div class="mt-5 grid gap-4 sm:grid-cols-2">
+                <div class="rounded-[1.5rem] bg-pink p-5 text-white">
+                  <p
+                    class="text-xs font-bold uppercase tracking-[0.2em] text-white/80"
+                  >
+                    Meta mensual
+                  </p>
+                  <p class="mt-2 text-4xl font-extrabold">115%</p>
+                  <p class="mt-2 text-sm text-white/85">
+                    Cumplimiento sostenido con foco en conversión.
+                  </p>
+                </div>
+                <div class="rounded-[1.5rem] bg-teal p-5 text-white">
+                  <p
+                    class="text-xs font-bold uppercase tracking-[0.2em] text-white/80"
+                  >
+                    Talento formado
+                  </p>
+                  <p class="mt-2 text-4xl font-extrabold">96+</p>
+                  <p class="mt-2 text-sm text-white/85">
+                    Onboarding, shadowing y acompañamiento efectivo.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div
+              class="absolute -bottom-6 -left-4 hidden rounded-3xl bg-peach px-5 py-4 shadow-soft md:block"
+            >
+              <p
+                class="text-xs font-bold uppercase tracking-[0.2em] text-ink/70"
+              >
+                Calidad
+              </p>
+              <p class="text-2xl font-extrabold text-ink">99.9% QA</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="px-4 pb-8 sm:px-6 lg:px-8"
+        aria-label="Métricas destacadas"
+      >
+        <div class="mx-auto grid max-w-6xl gap-5 md:grid-cols-4">
+          <article
+            class="card-hover rounded-[1.75rem] bg-ochre p-6 shadow-soft"
+          >
+            <p class="text-sm font-bold uppercase tracking-[0.2em] text-ink/70">
+              Experiencia
+            </p>
+            <p class="mt-3 text-4xl font-extrabold text-ink">5+</p>
+            <p class="mt-2 text-sm text-ink/80">
+              Años impulsando resultados en call center.
+            </p>
+          </article>
+          <article
+            class="card-hover rounded-[1.75rem] bg-lavender p-6 shadow-soft"
+          >
+            <p class="text-sm font-bold uppercase tracking-[0.2em] text-ink/70">
+              Conversión
+            </p>
+            <p class="mt-3 text-4xl font-extrabold text-ink">115%</p>
+            <p class="mt-2 text-sm text-ink/80">
+              Cumplimiento de meta comercial por trimestres consecutivos.
+            </p>
+          </article>
+          <article
+            class="card-hover rounded-[1.75rem] bg-pink p-6 text-white shadow-soft"
+          >
+            <p
+              class="text-sm font-bold uppercase tracking-[0.2em] text-white/80"
+            >
+              Formación
+            </p>
+            <p class="mt-3 text-4xl font-extrabold">96+</p>
+            <p class="mt-2 text-sm text-white/85">
+              Colaboradores capacitados con foco en performance.
+            </p>
+          </article>
+          <article
+            class="card-hover rounded-[1.75rem] bg-teal p-6 text-white shadow-soft"
+          >
+            <p
+              class="text-sm font-bold uppercase tracking-[0.2em] text-white/80"
+            >
+              QA
+            </p>
+            <p class="mt-3 text-4xl font-extrabold">99.9%</p>
+            <p class="mt-2 text-sm text-white/85">
+              Control de calidad alto incluso en alto volumen.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="perfil" class="anchor-section px-4 py-20 sm:px-6 lg:px-8">
+        <div
+          class="mx-auto max-w-5xl rounded-[2rem] border border-line bg-cream p-8 shadow-soft sm:p-10"
+        >
+          <p
+            class="mb-3 text-sm font-bold uppercase tracking-[0.25em] text-coral"
+          >
+            Sobre Mariam
+          </p>
+          <div class="grid gap-8 lg:grid-cols-[1.1fr_.9fr]">
+            <div>
+              <h2
+                class="display-title text-4xl font-extrabold text-ink sm:text-5xl"
+              >
+                Perfil profesional con calidez, datos y liderazgo.
+              </h2>
+              <p class="mt-5 text-lg leading-8 text-body">
+                Profesional en ventas y operaciones de call center orientada a
+                maximizar resultados y sostener KPIs comerciales. Experiencia
+                real en capacitación, shadowing, manejo de objeciones,
+                resolución de conflictos y decisiones basadas en datos.
+              </p>
+            </div>
+            <div class="grid gap-4">
+              <div class="rounded-[1.5rem] bg-canvas p-5 shadow-soft">
+                <p
+                  class="text-sm font-bold uppercase tracking-[0.2em] text-teal"
+                >
+                  Objetivo
+                </p>
+                <p class="mt-2 text-body">
+                  Asumir una posición de supervisión para elevar el rendimiento
+                  del equipo, reducir rotación y superar métricas de operación.
+                </p>
+              </div>
+              <div class="rounded-[1.5rem] bg-mint p-5 shadow-soft">
+                <p
+                  class="text-sm font-bold uppercase tracking-[0.2em] text-teal"
+                >
+                  Fortalezas
+                </p>
+                <p class="mt-2 text-body">
+                  Coaching práctico, disciplina operativa, empatía con el equipo
+                  y foco constante en calidad + conversión.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="impacto" class="anchor-section px-4 py-20 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-6xl">
+          <div class="mb-12 max-w-3xl">
+            <p
+              class="mb-3 text-sm font-bold uppercase tracking-[0.25em] text-coral"
+            >
+              Valor agregado
+            </p>
+            <h2
+              class="display-title text-4xl font-extrabold text-ink sm:text-5xl"
+            >
+              Qué gana un equipo cuando Mariam lidera la operación.
+            </h2>
+            <p class="mt-5 text-lg leading-8 text-body">
+              No solo vende: ordena la operación, acompaña a las personas y
+              traduce datos en acciones concretas para mejorar calidad, ritmo y
+              cierre comercial.
+            </p>
+          </div>
+
+          <div class="grid gap-6 lg:grid-cols-3">
+            <article
+              class="card-hover rounded-[2rem] border border-line bg-canvas p-7 shadow-soft"
+            >
+              <div
+                class="flex h-12 w-12 items-center justify-center rounded-2xl bg-pink text-white shadow-soft"
+              >
+                <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+              </div>
+              <h3 class="mt-5 text-2xl font-extrabold text-ink">
+                Seguimiento con criterio
+              </h3>
+              <p class="mt-3 leading-7 text-body">
+                Lee KPIs, detecta desvíos temprano y convierte la data en
+                decisiones operativas accionables.
+              </p>
+            </article>
+
+            <article
+              class="card-hover rounded-[2rem] bg-teal p-7 text-white shadow-soft"
+            >
+              <div
+                class="flex h-12 w-12 items-center justify-center rounded-2xl bg-white/10 text-white shadow-soft"
+              >
+                <i class="fa-solid fa-people-group" aria-hidden="true"></i>
+              </div>
+              <h3 class="mt-5 text-2xl font-extrabold">Liderazgo cercano</h3>
+              <p class="mt-3 leading-7 text-white/85">
+                Combina coaching, shadowing y comunicación directa para elevar
+                confianza y performance sin perder calidez.
+              </p>
+            </article>
+
+            <article
+              class="card-hover rounded-[2rem] bg-peach p-7 text-ink shadow-soft"
+            >
+              <div
+                class="flex h-12 w-12 items-center justify-center rounded-2xl bg-white/50 text-ink shadow-soft"
+              >
+                <i class="fa-solid fa-headset" aria-hidden="true"></i>
+              </div>
+              <h3 class="mt-5 text-2xl font-extrabold">
+                Piso operativo fuerte
+              </h3>
+              <p class="mt-3 leading-7 text-ink/85">
+                Se mueve bien en contextos de volumen, objeciones y
+                escalaciones, cuidando SLA, QA y cierre comercial.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="experiencia"
+        class="anchor-section px-4 py-20 sm:px-6 lg:px-8"
+      >
+        <div class="mx-auto max-w-6xl">
+          <div class="mb-12 text-center">
+            <p
+              class="mb-3 text-sm font-bold uppercase tracking-[0.25em] text-coral"
+            >
+              Trayectoria
+            </p>
+            <h2
+              class="display-title text-4xl font-extrabold text-ink sm:text-5xl"
+            >
+              Experiencia laboral
+            </h2>
+          </div>
+
+          <div class="grid gap-6 lg:grid-cols-3">
+            <article
+              class="card-hover rounded-[2rem] bg-pink p-7 text-white shadow-soft"
+            >
+              <div class="mb-5 flex items-center justify-between gap-3">
+                <span
+                  class="rounded-full bg-white/20 px-4 py-2 text-xs font-bold uppercase tracking-[0.2em]"
+                  >Actualidad</span
+                >
+                <i class="fa-solid fa-headset text-2xl" aria-hidden="true"></i>
+              </div>
+              <h3 class="text-2xl font-extrabold">Agente de Ventas Senior</h3>
+              <p class="mt-1 text-sm font-medium text-white/80">
+                Cuéntame Costa Rica S.A. · San José
+              </p>
+              <p
+                class="mt-2 text-xs font-bold uppercase tracking-[0.2em] text-white/70"
+              >
+                Mar 2022 – Actualidad
+              </p>
+              <ul class="mt-5 space-y-3 text-sm leading-6 text-white/90">
+                <li>
+                  • 115% de cumplimiento en meta mensual por 2 trimestres
+                  consecutivos.
+                </li>
+                <li>
+                  • Formación de más de 96 ingresos con alcance de metas
+                  post-entrenamiento.
+                </li>
+                <li>
+                  • Organización operativa en piso durante picos de alto
+                  volumen.
+                </li>
+                <li>
+                  • Retención y manejo de objeciones con QA superior al 99.9%.
+                </li>
+              </ul>
+            </article>
+
+            <article
+              class="card-hover rounded-[2rem] bg-lavender p-7 text-ink shadow-soft"
+            >
+              <div class="mb-5 flex items-center justify-between gap-3">
+                <span
+                  class="rounded-full bg-white/50 px-4 py-2 text-xs font-bold uppercase tracking-[0.2em]"
+                  >Panamá</span
+                >
+                <i class="fa-solid fa-glasses text-2xl" aria-hidden="true"></i>
+              </div>
+              <h3 class="text-2xl font-extrabold">
+                Soporte Operativo y Cobros
+              </h3>
+              <p class="mt-1 text-sm font-medium text-ink/70">
+                Óptica Visión Center · Panamá
+              </p>
+              <p
+                class="mt-2 text-xs font-bold uppercase tracking-[0.2em] text-ink/60"
+              >
+                Aprox. 3 años
+              </p>
+              <ul class="mt-5 space-y-3 text-sm leading-6 text-ink/85">
+                <li>
+                  • Gestión de cobros y contabilidad básica para sostener la
+                  fluidez financiera.
+                </li>
+                <li>
+                  • Coordinación operativa para sucursales nacionales en fines
+                  de semana.
+                </li>
+                <li>
+                  • Resolución de conflictos y casos complejos para
+                  fidelización.
+                </li>
+              </ul>
+            </article>
+
+            <article
+              class="card-hover rounded-[2rem] bg-peach p-7 text-ink shadow-soft"
+            >
+              <div class="mb-5 flex items-center justify-between gap-3">
+                <span
+                  class="rounded-full bg-white/50 px-4 py-2 text-xs font-bold uppercase tracking-[0.2em]"
+                  >Servicio</span
+                >
+                <i
+                  class="fa-solid fa-beer-mug-empty text-2xl"
+                  aria-hidden="true"
+                ></i>
+              </div>
+              <h3 class="text-2xl font-extrabold">Servicio al Cliente L1</h3>
+              <p class="mt-1 text-sm font-medium text-ink/70">
+                Cervecería Nacional · Panamá
+              </p>
+              <p
+                class="mt-2 text-xs font-bold uppercase tracking-[0.2em] text-ink/60"
+              >
+                Aprox. 6 meses
+              </p>
+              <ul class="mt-5 space-y-3 text-sm leading-6 text-ink/85">
+                <li>
+                  • Atención nacional Tier 1 con alto volumen de contactos.
+                </li>
+                <li>
+                  • Gestión B2B/B2C, reclamos y escalaciones garantizando SLA.
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="habilidades"
+        class="anchor-section px-4 py-20 sm:px-6 lg:px-8"
+      >
+        <div class="mx-auto max-w-6xl">
+          <div class="mb-12 text-center">
+            <p
+              class="mb-3 text-sm font-bold uppercase tracking-[0.25em] text-coral"
+            >
+              Habilidades
+            </p>
+            <h2
+              class="display-title text-4xl font-extrabold text-ink sm:text-5xl"
+            >
+              Lo que Mariam hace muy bien
+            </h2>
+          </div>
+          <div class="grid gap-6 lg:grid-cols-[1.1fr_.9fr]">
+            <div class="grid gap-6">
+              <div class="rounded-[2rem] bg-teal p-8 text-white shadow-soft">
+                <h3 class="text-2xl font-extrabold">Core operativo</h3>
+                <div class="mt-5 flex flex-wrap gap-3 text-sm font-medium">
+                  <span class="rounded-full bg-white/10 px-4 py-2"
+                    >Análisis de KPIs</span
+                  >
+                  <span class="rounded-full bg-white/10 px-4 py-2"
+                    >Conversión & QA</span
+                  >
+                  <span class="rounded-full bg-white/10 px-4 py-2"
+                    >Manejo de AHT</span
+                  >
+                  <span class="rounded-full bg-white/10 px-4 py-2"
+                    >Escalaciones Tier 1 & 2</span
+                  >
+                </div>
+              </div>
+              <div class="rounded-[2rem] bg-ochre p-8 text-ink shadow-soft">
+                <h3 class="text-2xl font-extrabold">Liderazgo en acción</h3>
+                <div class="mt-5 flex flex-wrap gap-3 text-sm font-medium">
+                  <span class="rounded-full bg-white/50 px-4 py-2"
+                    >Coaching & Mentoring</span
+                  >
+                  <span class="rounded-full bg-white/50 px-4 py-2"
+                    >Shadowing</span
+                  >
+                  <span class="rounded-full bg-white/50 px-4 py-2"
+                    >Comunicación asertiva</span
+                  >
+                  <span class="rounded-full bg-white/50 px-4 py-2"
+                    >Motivación de equipos</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="grid gap-6">
+              <div
+                class="rounded-[2rem] border border-line bg-canvas p-8 shadow-soft"
+              >
+                <h3 class="text-2xl font-extrabold text-ink">
+                  Herramientas & técnicas
+                </h3>
+                <ul class="mt-5 grid gap-3 text-sm text-body">
+                  <li class="rounded-xl bg-soft px-4 py-3">Microsoft Office</li>
+                  <li class="rounded-xl bg-soft px-4 py-3">Sistemas CRM</li>
+                  <li class="rounded-xl bg-soft px-4 py-3">
+                    Plataformas de marcación
+                  </li>
+                  <li class="rounded-xl bg-soft px-4 py-3">
+                    Contabilidad básica
+                  </li>
+                </ul>
+              </div>
+              <div class="rounded-[2rem] bg-cream p-8 shadow-soft">
+                <h3 class="text-2xl font-extrabold text-ink">
+                  Formación académica
+                </h3>
+                <div class="mt-5 space-y-4 text-sm text-body">
+                  <article class="rounded-[1.5rem] bg-canvas p-5">
+                    <p class="font-bold text-ink">
+                      Técnico en Servicio al Cliente
+                    </p>
+                    <p>INA · Costa Rica</p>
+                    <span
+                      class="mt-2 inline-block rounded-full bg-mint px-3 py-1 text-xs font-bold text-teal"
+                      >2021</span
+                    >
+                  </article>
+                  <article class="rounded-[1.5rem] bg-canvas p-5">
+                    <p class="font-bold text-ink">
+                      Certificación en Emprendimiento
+                    </p>
+                    <p>INA · Costa Rica</p>
+                    <span
+                      class="mt-2 inline-block rounded-full bg-lavender px-3 py-1 text-xs font-bold text-ink"
+                      >2021</span
+                    >
+                  </article>
+                  <article class="rounded-[1.5rem] bg-canvas p-5">
+                    <p class="font-bold text-ink">Bachiller en Comercio</p>
+                    <p>ICED · Panamá</p>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer
+      id="contacto"
+      class="anchor-section px-4 pb-16 pt-8 sm:px-6 lg:px-8"
+    >
+      <div
+        class="mx-auto max-w-5xl rounded-[2.2rem] bg-soft p-8 shadow-soft sm:p-10"
+      >
+        <div class="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
+          <div>
+            <p
+              class="mb-3 text-sm font-bold uppercase tracking-[0.25em] text-coral"
+            >
+              Contacto
+            </p>
+            <h2 class="display-title text-4xl font-extrabold text-ink">
+              ¿Lista para subir los KPIs del equipo?
+            </h2>
+            <p class="mt-4 max-w-2xl text-lg leading-8 text-body">
+              Mariam está lista para aportar experiencia operativa, liderazgo
+              cercano y foco comercial en tu centro de contacto.
+            </p>
+          </div>
+          <a
+            href="mailto:mariamrojas16596@gmail.com"
+            class="focus-ring inline-flex min-h-[52px] items-center justify-center rounded-2xl bg-ink px-6 py-4 text-center font-semibold text-white transition hover:-translate-y-1 hover:bg-pink"
+          >
+            Escribirme ahora
+          </a>
+        </div>
+
+        <div class="mt-8 grid gap-4 md:grid-cols-3">
+          <a
+            href="tel:87755452"
+            class="focus-ring inline-flex min-h-[88px] items-start rounded-[1.5rem] bg-canvas px-5 py-4 text-body transition hover:-translate-y-1 hover:bg-cream"
+          >
+            <i
+              class="fa-solid fa-phone mr-3 mt-1 text-pink"
+              aria-hidden="true"
+            ></i>
+            <span>
+              <span
+                class="block text-xs font-bold uppercase tracking-[0.2em] text-body/60"
+                >Teléfono</span
+              >
+              <span class="mt-2 block font-semibold text-ink">8775-5452</span>
+            </span>
+          </a>
+          <a
+            href="mailto:mariamrojas16596@gmail.com"
+            class="focus-ring inline-flex min-h-[88px] min-w-0 items-start rounded-[1.5rem] bg-canvas px-5 py-4 text-body transition hover:-translate-y-1 hover:bg-cream"
+          >
+            <i
+              class="fa-solid fa-envelope mr-3 mt-1 text-pink"
+              aria-hidden="true"
+            ></i>
+            <span class="min-w-0">
+              <span
+                class="block text-xs font-bold uppercase tracking-[0.2em] text-body/60"
+                >Correo</span
+              >
+              <span class="mt-2 block break-all font-semibold text-ink"
+                >mariamrojas16596@gmail.com</span
+              >
+            </span>
+          </a>
+          <div
+            class="flex min-h-[88px] items-start rounded-[1.5rem] bg-canvas px-5 py-4 text-body"
+          >
+            <i
+              class="fa-solid fa-location-dot mr-3 mt-1 text-pink"
+              aria-hidden="true"
+            ></i>
+            <span>
+              <span
+                class="block text-xs font-bold uppercase tracking-[0.2em] text-body/60"
+                >Ubicación</span
+              >
+              <span class="mt-2 block font-semibold text-ink"
+                >San José, Costa Rica</span
+              >
+            </span>
+          </div>
+        </div>
+
+        <div
+          class="mt-8 flex flex-col gap-3 border-t border-line/80 pt-6 text-sm text-body/70 sm:flex-row sm:items-center sm:justify-between"
+        >
+          <p>© <span id="current-year">2026</span> Mariam Rojas Ávila.</p>
+          <p>
+            CV interactivo con estilo cálido, profesional y orientado a
+            resultados.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("current-year").textContent =
+        new Date().getFullYear();
+    </script>
+  </body>
+</html>
